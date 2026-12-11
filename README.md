@@ -53,12 +53,15 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 ## CIRCUIT DIAGRAMS
 
 ### A. KVL circuit diagram
+<img width="1220" height="600" alt="image" src="https://github.com/user-attachments/assets/4bc888ae-5ee3-448d-b9f3-e027d04882a7" />
 
 *[ Insert the KVL circuit diagram here ]*
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
+<img width="1213" height="582" alt="image" src="https://github.com/user-attachments/assets/7e3f1fbf-1f3a-4b76-9e37-7881db8c34d4" />
+
 
 *[ Insert the KCL circuit diagram here ]*
 
@@ -83,6 +86,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ## OBSERVATION AND TABULATION
 
 ### A. KVL – Voltage measurements
+<img width="1600" height="931" alt="image" src="https://github.com/user-attachments/assets/32b6698c-1491-4a8c-a17e-504112153cb0" />
 
 | S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -90,6 +94,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 | Practical | | | | | |
 
 ### B. KCL – Current measurements
+<img width="1521" height="804" alt="image" src="https://github.com/user-attachments/assets/1e8d8c80-d519-41dd-84c9-b9e54be7f07b" />
 
 | S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -99,6 +104,8 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ## CALCULATIONS
 
 ### A. KVL
+<img width="1600" height="1361" alt="image" src="https://github.com/user-attachments/assets/87a4b426-bf61-46c3-8e3c-b28502d18a17" />
+<img width="1489" height="844" alt="image" src="https://github.com/user-attachments/assets/32bfaca3-557d-46df-b54f-3008e5bb0adf" />
 
 According to KVL, **Vs = VR1 + VR2 + VR3**.
 
@@ -109,6 +116,8 @@ Substitute the observed values and verify that the algebraic sum of the voltage 
 **Figure 5:** KVL calculation
 
 ### B. KCL
+<img width="1600" height="1214" alt="image" src="https://github.com/user-attachments/assets/31d9eccc-08be-4086-8f21-891b9545d753" />
+<img width="1271" height="1600" alt="image" src="https://github.com/user-attachments/assets/25d3e62b-7b6f-417a-b53d-258e587f8c5c" />
 
 According to KCL, **It = I1 + I2 + I3**.
 
