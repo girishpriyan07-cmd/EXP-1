@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | Girish Priyan G | **Reg. No.:** |212225080012  |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |11.12.2026 | **Batch / Section:** | |
 
 ---
 
